@@ -1,0 +1,2 @@
+# inline-function
+inline function
